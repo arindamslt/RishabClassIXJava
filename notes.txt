@@ -1,0 +1,57 @@
+A data type in Java specifies the type of data that a variable can store. It also determines the memory required and the range of values that can be stored.
+Java data types are classified into two categories:
+1. Primitive Data Types
+2. Non-Primitive Data Types (Reference Types)
+1. Primitive Data Types
+Java provides 8 primitive data types.
+A. Integer Data Types
+These data types are used to store whole numbers (without decimal points).
+Data Type	Memory	   Range
+===============================================
+byte	        1 byte	-128 to 127
+short	        2 bytes	-32,768 to 32,767
+int	        4 bytes	-2³¹ to 2³¹ - 1
+long	        8 bytes	-2⁶³ to 2⁶³ - 1
+===============================================+
+B. Floating-Point Data Types
+These data types are used to store decimal numbers.
+Data Type	Memory	Precision
+float	      4 bytes	Approximately 6–7 decimal digits
+double	     8 bytes	Approximately 15–16 decimal digits
+=========================================================
+C. Character Data Type
+The char data type is used to store a single character.
+- Memory: 2 bytes
+- Uses Unicode characters.
+- Character values are enclosed within single quotation marks.
+=============================================================
+D. Boolean Data Type
+The boolean data type stores only two possible values:
+- true
+- false
+============================================================
+2. Non-Primitive Data Types
+Non-primitive data types are also known as reference data types.
+
+Examples:
+Data Type	Description	                   Example
+String	     Stores a sequence of characters	"String name = ""Rahul"";"
+Array	     Stores multiple values	       int a[] = {10,20,30};
+Class	   Blueprint for creating objects	Student s = new Student();
+Interface	Defines a contract for classes	Runnable r;
+Enum	   Defines a fixed set of constants	enum Day {MON,TUE};
+======================================================================
+4. Difference between Primitive and Non-Primitive Data Types
+Primitive	                        Non-Primitive
+Built into Java	                     Includes classes and other reference types
+Stores a value directly	              Stores a reference to an object or array
+Has fixed size (as specified by Java)	Size depends on the type and implementation
+Cannot call methods on primitive values	Can have methods (depending on the type)
+Example: int, char	                  Example: String, Array
+==========================================================================
+4. Rules for naming variables
+1. A variable name cannot begin with a digit.
+2. Spaces are not allowed.
+3. Java keywords cannot be used.
+4. Variable names are case-sensitive.
+5. Special characters are generally not allowed except underscore and dollar sign.
