@@ -55,3 +55,13 @@ Example: int, char	                  Example: String, Array
 3. Java keywords cannot be used.
 4. Variable names are case-sensitive.
 5. Special characters are generally not allowed except underscore and dollar sign.
+================================================================================
+Types of Operators in Java
+1. Arithmetic Operators
+2. Relational Operators
+3. Logical Operators
+4. Assignment Operators
+5. Unary Operators
+6. Increment and Decrement Operators
+7. Conditional (Ternary) Operator
+=================================================================================
