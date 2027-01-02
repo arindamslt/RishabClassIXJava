@@ -121,4 +121,43 @@ CLASS WRITING CONVENTION
 ALWAYS START WITH CAPITAL LETTER
 FOR EX:Test
     Ex:TestNet
+======================================================
+DATE:30.12.2026
+=======================================
+1.FIBONACCI SERIES
+2.NIVEM NUMBER
+======================================
+OPERATOR
+============================================
+OPERATOR IS ASPECIAL SYMBOL WHICH IS USED FOR SPECIAL PURPOSE
+Types of Operators in Java
+1. Arithmetic Operators
++ − × ÷ %
+2. Relational Operators
+< > <= >=
+3. Logical Operators
+&& || !
+Assignment Operators
+= += -= *= /=
+5. Unary Operators
+Operator	Name	Purpose
++	Unary Plus	Indicates a positive value
+-	Unary Minus	Changes the sign of a value
+++	Increment	Increases value by 1
+--	Decrement	Decreases value by 1
+!	Logical NOT	Reverses Boolean value
+~	Bitwise Complement	Reverses individual bits
+
+PRE INCREMENT
+++a
+FIRST INCRASE AND THE STORE THE VALUE
+
+POST INCREMENT
+a++
+FIRST STORE THEN INCREASE
+
+Conditional (Ternary) Operator
+=====================================
+
+
 
